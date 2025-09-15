@@ -1,6 +1,7 @@
 # Frontend Mentor - Recipe page solution
 
-This is a solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is my solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm).  
+The challenge was to build a simple recipe page and make it look as close to the design as possible.  
 
 ## Table of contents
 
@@ -29,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/iniesta375/Recipe)
+- Live Site URL: [Add live site URL here](https://omelle.netlify.app/)
 
 ## My process
 I started by writing the HTML structure using semantic tags.  
